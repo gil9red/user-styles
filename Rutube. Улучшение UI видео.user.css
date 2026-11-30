@@ -16,6 +16,9 @@
     /* Кнопка "Поделиться" */
     .wdp-video-row-actions-button-module__item:has(.svg-icon--IconVideoToolbarShareVideo)
     button:has(.svg-icon--IconDsMainShare)
+    
+    /* Рекомендуемые видео в конце видео */
+    div[class *= endscreen-module__recommendations__]
         display: none
         
     .wdp-header-module__header
