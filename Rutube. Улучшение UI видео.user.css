@@ -1,6 +1,6 @@
 /* ==UserStyle==
 @name         Rutube. Улучшение UI видео
-@version      2026-11-29
+@version      2026-12-01
 @namespace    gil9red
 @author       gil9red
 @homepageURL  https://github.com/gil9red/user-styles/blob/main/Rutube.%20Улучшение%20UI%20видео.user.css
@@ -20,4 +20,7 @@
         
     .wdp-header-module__header
         padding-top: 10px
-        padding-bottom: 0px
+        padding-bottom: 10px
+    
+    .video-page-layout-module__cinema-light
+        margin: 0px
