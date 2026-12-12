@@ -1,0 +1,20 @@
+/* ==UserStyle==
+@name         Gamestatus. Улучшение UI
+@version      2026-12-13
+@namespace    gil9red
+@author       gil9red
+@homepageURL  https://github.com/gil9red/user-styles/blob/main/Gamestatus.%20Улучшение%20UI.user.css
+@updateURL    https://github.com/gil9red/user-styles/raw/main/Gamestatus.%20Улучшение%20UI.user.css
+@preprocessor stylus
+==/UserStyle== */
+
+@-moz-document domain("gamestatus.info")
+    .game-info__btn--locked
+    .game-info__btn--subscribe
+        display: none !important
+    
+    .game-info__btn--steam
+        width: 100% !important
+    
+    .game-hero
+        height: 200px !important
