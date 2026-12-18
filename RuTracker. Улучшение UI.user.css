@@ -1,0 +1,28 @@
+/* ==UserStyle==
+@name         RuTracker. Улучшение UI
+@version      2026-12-19
+@namespace    gil9red
+@author       gil9red
+@homepageURL  https://github.com/gil9red/user-styles/blob/main/RuTracker.%20Улучшение%20UI.user.css
+@updateURL    https://github.com/gil9red/user-styles/raw/main/RuTracker.%20Улучшение%20UI.user.css
+@preprocessor stylus
+==/UserStyle== */
+
+@-moz-document url-prefix("https://rutracker.net/forum/tracker.php")
+    #logo
+    #logo table
+    .site-logo
+        min-height: 50px !important
+        height: 50px !important
+    
+    .site-logo
+        width: auto
+    
+    table .maintitle
+        display: none
+    
+    table .maintitle ~ p
+        margin: 0px !important
+    
+    #page_content
+        padding: 2px 10px 0
